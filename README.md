@@ -1,4 +1,4 @@
-# Enterprise AI Knowledge Hub with Fabric Data Intelligence
+# Enterprise AI Knowledge Hub with Fabric Data Intelligence - Moeed
 
 A production-grade enterprise knowledge platform that unifies structured business data from D365 F&O (via Microsoft Fabric Lakehouse) with unstructured company documents (via Azure AI Search RAG), featuring Agent 365 governance patterns for enterprise-ready AI deployment.
 
@@ -125,10 +125,4 @@ ai-knowledge-hub/
      -H "Content-Type: application/json" \
      -d '{"Message": "Who are our top 5 customers?"}'
 ```
-
-## Author
-
-**Abdullah Agha** — Enterprise Solution Architect & AI Developer
-- 12+ years in Microsoft Dynamics 365, Azure Integration, and Enterprise AI
-- GitHub: [@abdullahaghaMAF](https://github.com/abdullahaghaMAF)
 ```
